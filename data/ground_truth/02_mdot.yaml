@@ -1,18 +1,18 @@
-insured_name: TODO
-producer_name: TODO
-certificate_date: TODO
-insurer_a_name: TODO
-insurer_a_naic: TODO
-gl_policy_number: TODO
-gl_effective: TODO
-gl_expiry: TODO
-gl_each_occurrence: TODO
-gl_general_aggregate: TODO
-auto_policy_number: TODO
-auto_combined_single_limit: TODO
-umbrella_policy_number: TODO
-umbrella_each_occurrence: TODO
-wc_policy_number: TODO
-wc_each_accident: TODO
-certificate_holder: TODO
-additional_insured_checked: TODO
+insured_name: Contractor XYZ
+producer_name: Producer ABC
+certificate_date: "2015-06-01"
+insurer_a_name: "Insurer #1"
+insurer_a_naic: "11223"
+gl_policy_number: CGL456123
+gl_effective: "2015-12-01"
+gl_expiry: "2016-12-01"
+gl_each_occurrence: 1000000
+gl_general_aggregate: 2000000
+auto_policy_number: AUT963741
+auto_combined_single_limit: 500000
+umbrella_policy_number: null
+umbrella_each_occurrence: null
+wc_policy_number: WCL145236
+wc_each_accident: 1000000
+certificate_holder: "State of Michigan, Attn: Department of Transportation, Office of Rail, 425 W Ottawa St., Lansing, MI 48933"
+additional_insured_checked: true

@@ -1,18 +1,18 @@
-insured_name: TODO
-producer_name: TODO
-certificate_date: TODO
-insurer_a_name: TODO
-insurer_a_naic: TODO
-gl_policy_number: TODO
-gl_effective: TODO
-gl_expiry: TODO
-gl_each_occurrence: TODO
-gl_general_aggregate: TODO
-auto_policy_number: TODO
-auto_combined_single_limit: TODO
-umbrella_policy_number: TODO
-umbrella_each_occurrence: TODO
-wc_policy_number: TODO
-wc_each_accident: TODO
-certificate_holder: TODO
-additional_insured_checked: TODO
+insured_name: Acme Holdings, Inc.
+producer_name: ABC Insurance Company
+certificate_date: "2020-01-01"
+insurer_a_name: Insurance Company A
+insurer_a_naic: "12345"
+gl_policy_number: XYZ1234567
+gl_effective: "2018-07-01"
+gl_expiry: "2019-06-30"
+gl_each_occurrence: 1000000
+gl_general_aggregate: 2000000
+auto_policy_number: null
+auto_combined_single_limit: 1000000
+umbrella_policy_number: AAA112233
+umbrella_each_occurrence: 2000000
+wc_policy_number: INS-3456-1234
+wc_each_accident: 100000
+certificate_holder: "THE BOARD OF REGENTS OF THE UNIVERSITY SYSTEM OF GEORGIA, KENNESAW STATE UNIVERSITY, 1000 CHASTAIN ROAD, KENNESAW, GA 30144"
+additional_insured_checked: false

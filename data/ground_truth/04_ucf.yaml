@@ -1,18 +1,18 @@
-insured_name: TODO
-producer_name: TODO
-certificate_date: TODO
-insurer_a_name: TODO
-insurer_a_naic: TODO
-gl_policy_number: TODO
-gl_effective: TODO
-gl_expiry: TODO
-gl_each_occurrence: TODO
-gl_general_aggregate: TODO
-auto_policy_number: TODO
-auto_combined_single_limit: TODO
-umbrella_policy_number: TODO
-umbrella_each_occurrence: TODO
-wc_policy_number: TODO
-wc_each_accident: TODO
-certificate_holder: TODO
-additional_insured_checked: TODO
+insured_name: Company A
+producer_name: "Insurance Agency, Inc."
+certificate_date: "01/01/20**"
+insurer_a_name: ABC Insurance Company
+insurer_a_naic: "#####"
+gl_policy_number: ABC1234569241-02
+gl_effective: "1/1/20**"
+gl_expiry: "1/1/20**"
+gl_each_occurrence: 1000000
+gl_general_aggregate: 1000000
+auto_policy_number: DEF9876543210-01
+auto_combined_single_limit: 1000000
+umbrella_policy_number: null
+umbrella_each_occurrence: null
+wc_policy_number: XYZ56798224 (FL)
+wc_each_accident: 500000
+certificate_holder: "University of Central Florida Board of Trustees, ATTN: Risk Management, 4365 Andromeda Loop N., MH 328, Orlando, FL 32816-0001"
+additional_insured_checked: true

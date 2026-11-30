@@ -1,18 +1,18 @@
-insured_name: TODO
-producer_name: TODO
-certificate_date: TODO
-insurer_a_name: TODO
-insurer_a_naic: TODO
-gl_policy_number: TODO
-gl_effective: TODO
-gl_expiry: TODO
-gl_each_occurrence: TODO
-gl_general_aggregate: TODO
-auto_policy_number: TODO
-auto_combined_single_limit: TODO
-umbrella_policy_number: TODO
-umbrella_each_occurrence: TODO
-wc_policy_number: TODO
-wc_each_accident: TODO
-certificate_holder: TODO
-additional_insured_checked: TODO
+insured_name: null
+producer_name: Broker Information
+certificate_date: null
+insurer_a_name: ABC Insurance Company
+insurer_a_naic: "####"
+gl_policy_number: XXX-XXXX
+gl_effective: null
+gl_expiry: null
+gl_each_occurrence: 1000000
+gl_general_aggregate: 2000000
+auto_policy_number: XXX-XXXX
+auto_combined_single_limit: 1000000
+umbrella_policy_number: null
+umbrella_each_occurrence: null
+wc_policy_number: XXX-XXXX
+wc_each_accident: 1000000
+certificate_holder: "Syracuse University, 640 Skytop Rd, Trailer 2, Syracuse, NY 13244"
+additional_insured_checked: false

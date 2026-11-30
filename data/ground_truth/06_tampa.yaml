@@ -1,18 +1,18 @@
-insured_name: TODO
-producer_name: TODO
-certificate_date: TODO
-insurer_a_name: TODO
-insurer_a_naic: TODO
-gl_policy_number: TODO
-gl_effective: TODO
-gl_expiry: TODO
-gl_each_occurrence: TODO
-gl_general_aggregate: TODO
-auto_policy_number: TODO
-auto_combined_single_limit: TODO
-umbrella_policy_number: TODO
-umbrella_each_occurrence: TODO
-wc_policy_number: TODO
-wc_each_accident: TODO
-certificate_holder: TODO
-additional_insured_checked: TODO
+insured_name: ABC Contractor
+producer_name: ABC Insurance Agency
+certificate_date: "2025-01-01"
+insurer_a_name: A.M. Best B+ VII or Better Insurance Carrier
+insurer_a_naic: null
+gl_policy_number: "123456789"
+gl_effective: "2025-01-01"
+gl_expiry: "2026-01-01"
+gl_each_occurrence: 1000000
+gl_general_aggregate: 2000000
+auto_policy_number: null
+auto_combined_single_limit: null
+umbrella_policy_number: null
+umbrella_each_occurrence: null
+wc_policy_number: null
+wc_each_accident: null
+certificate_holder: "City of Tampa, Mobility Department, 306 E Jackson St, 4E, Tampa, FL 33602"
+additional_insured_checked: true
