@@ -1,0 +1,8 @@
+.venv/
+.env
+outputs/
+data/forms/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store

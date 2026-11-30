@@ -1,0 +1,6 @@
+anthropic
+pydantic
+pdfplumber
+pymupdf
+rapidfuzz
+pyyaml
