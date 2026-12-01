@@ -1,0 +1,710 @@
+{
+  "generated": "2026-11-30",
+  "run1": {
+    "dir": "outputs/run1",
+    "metrics": {
+      "strict_accuracy": 0.9074074074074074,
+      "lenient_accuracy": 0.9722222222222222,
+      "per_field_strict": {
+        "insured_name": 1.0,
+        "producer_name": 1.0,
+        "certificate_date": 0.8333333333333334,
+        "insurer_a_name": 1.0,
+        "insurer_a_naic": 0.6666666666666666,
+        "gl_policy_number": 0.8333333333333334,
+        "gl_effective": 0.8333333333333334,
+        "gl_expiry": 0.8333333333333334,
+        "gl_each_occurrence": 1.0,
+        "gl_general_aggregate": 1.0,
+        "auto_policy_number": 0.8333333333333334,
+        "auto_combined_single_limit": 1.0,
+        "umbrella_policy_number": 1.0,
+        "umbrella_each_occurrence": 1.0,
+        "wc_policy_number": 0.8333333333333334,
+        "wc_each_accident": 1.0,
+        "certificate_holder": 0.8333333333333334,
+        "additional_insured_checked": 0.8333333333333334
+      },
+      "per_field_lenient": {
+        "insured_name": 1.0,
+        "producer_name": 1.0,
+        "certificate_date": 0.8333333333333334,
+        "insurer_a_name": 1.0,
+        "insurer_a_naic": 1.0,
+        "gl_policy_number": 1.0,
+        "gl_effective": 1.0,
+        "gl_expiry": 1.0,
+        "gl_each_occurrence": 1.0,
+        "gl_general_aggregate": 1.0,
+        "auto_policy_number": 1.0,
+        "auto_combined_single_limit": 1.0,
+        "umbrella_policy_number": 1.0,
+        "umbrella_each_occurrence": 1.0,
+        "wc_policy_number": 1.0,
+        "wc_each_accident": 1.0,
+        "certificate_holder": 0.8333333333333334,
+        "additional_insured_checked": 0.8333333333333334
+      },
+      "per_form_strict": {
+        "01_kennesaw": 1.0,
+        "02_mdot": 0.9444444444444444,
+        "03_nyc": 1.0,
+        "04_ucf": 0.7777777777777778,
+        "06_tampa": 1.0,
+        "08_syracuse": 0.7222222222222222
+      },
+      "per_form_lenient": {
+        "01_kennesaw": 1.0,
+        "02_mdot": 0.9444444444444444,
+        "03_nyc": 1.0,
+        "04_ucf": 0.9444444444444444,
+        "06_tampa": 1.0,
+        "08_syracuse": 0.9444444444444444
+      },
+      "per_form_sources": {
+        "01_kennesaw": [
+          "text",
+          "image"
+        ],
+        "02_mdot": [
+          "text",
+          "form_fields",
+          "image"
+        ],
+        "03_nyc": [
+          "text",
+          "image"
+        ],
+        "04_ucf": [
+          "text",
+          "image"
+        ],
+        "06_tampa": [
+          "text",
+          "image"
+        ],
+        "08_syracuse": [
+          "text",
+          "image"
+        ]
+      },
+      "hallucination_null_slots": 58,
+      "hallucination_count": 0,
+      "hallucination_rate": 0.0,
+      "validator_true_positives": 1,
+      "validator_false_positives": 0,
+      "validator_false_negatives": 9,
+      "validator_fp_list": []
+    }
+  },
+  "run2": {
+    "dir": "outputs/run2",
+    "metrics": {
+      "strict_accuracy": 0.8888888888888888,
+      "lenient_accuracy": 0.9629629629629629,
+      "per_field_strict": {
+        "insured_name": 0.6666666666666666,
+        "producer_name": 0.8333333333333334,
+        "certificate_date": 0.8333333333333334,
+        "insurer_a_name": 1.0,
+        "insurer_a_naic": 0.6666666666666666,
+        "gl_policy_number": 0.8333333333333334,
+        "gl_effective": 0.8333333333333334,
+        "gl_expiry": 0.8333333333333334,
+        "gl_each_occurrence": 1.0,
+        "gl_general_aggregate": 1.0,
+        "auto_policy_number": 0.8333333333333334,
+        "auto_combined_single_limit": 1.0,
+        "umbrella_policy_number": 1.0,
+        "umbrella_each_occurrence": 1.0,
+        "wc_policy_number": 0.8333333333333334,
+        "wc_each_accident": 1.0,
+        "certificate_holder": 1.0,
+        "additional_insured_checked": 0.8333333333333334
+      },
+      "per_field_lenient": {
+        "insured_name": 0.6666666666666666,
+        "producer_name": 0.8333333333333334,
+        "certificate_date": 1.0,
+        "insurer_a_name": 1.0,
+        "insurer_a_naic": 1.0,
+        "gl_policy_number": 1.0,
+        "gl_effective": 1.0,
+        "gl_expiry": 1.0,
+        "gl_each_occurrence": 1.0,
+        "gl_general_aggregate": 1.0,
+        "auto_policy_number": 1.0,
+        "auto_combined_single_limit": 1.0,
+        "umbrella_policy_number": 1.0,
+        "umbrella_each_occurrence": 1.0,
+        "wc_policy_number": 1.0,
+        "wc_each_accident": 1.0,
+        "certificate_holder": 1.0,
+        "additional_insured_checked": 0.8333333333333334
+      },
+      "per_form_strict": {
+        "01_kennesaw": 1.0,
+        "02_mdot": 1.0,
+        "03_nyc": 0.9444444444444444,
+        "04_ucf": 0.6666666666666666,
+        "06_tampa": 1.0,
+        "08_syracuse": 0.7222222222222222
+      },
+      "per_form_lenient": {
+        "01_kennesaw": 1.0,
+        "02_mdot": 1.0,
+        "03_nyc": 0.9444444444444444,
+        "04_ucf": 0.8888888888888888,
+        "06_tampa": 1.0,
+        "08_syracuse": 0.9444444444444444
+      },
+      "per_form_sources": {
+        "01_kennesaw": [
+          "text",
+          "image"
+        ],
+        "02_mdot": [
+          "text",
+          "form_fields",
+          "image"
+        ],
+        "03_nyc": [
+          "text",
+          "image"
+        ],
+        "04_ucf": [
+          "text",
+          "image"
+        ],
+        "06_tampa": [
+          "text",
+          "image"
+        ],
+        "08_syracuse": [
+          "text",
+          "image"
+        ]
+      },
+      "hallucination_null_slots": 58,
+      "hallucination_count": 0,
+      "hallucination_rate": 0.0,
+      "validator_true_positives": 0,
+      "validator_false_positives": 0,
+      "validator_false_negatives": 12,
+      "validator_fp_list": []
+    },
+    "changes_from_run1": [
+      {
+        "form": "02_mdot",
+        "field": "certificate_holder",
+        "direction": "fixed",
+        "strict_run1": false,
+        "strict_run2": true,
+        "lenient_run1": false,
+        "lenient_run2": true,
+        "run1_extracted": "State of Michigan",
+        "run2_extracted": "State of Michigan\nAttn: Department of Transportation, Office of Rail\n425 W Ottawa St.\nLansing, MI 48933"
+      },
+      {
+        "form": "03_nyc",
+        "field": "insured_name",
+        "direction": "regressed",
+        "strict_run1": true,
+        "strict_run2": false,
+        "lenient_run1": true,
+        "lenient_run2": false,
+        "run1_extracted": "GRANTEE ORGANIZATION",
+        "run2_extracted": "GRANTEE ORGANIZATION NAME STREET ADDRESS CITY, STATE ZIP"
+      },
+      {
+        "form": "04_ucf",
+        "field": "insured_name",
+        "direction": "regressed",
+        "strict_run1": true,
+        "strict_run2": false,
+        "lenient_run1": true,
+        "lenient_run2": false,
+        "run1_extracted": "Company A",
+        "run2_extracted": "Company A\n567 Unknown Circle\nYour City, GA 56789-1234"
+      },
+      {
+        "form": "04_ucf",
+        "field": "producer_name",
+        "direction": "regressed",
+        "strict_run1": true,
+        "strict_run2": false,
+        "lenient_run1": true,
+        "lenient_run2": false,
+        "run1_extracted": "Insurance Agency, Inc.",
+        "run2_extracted": "Insurance Agency, Inc.\n1234 No Name Street\nAnywhere, FL 01234-5678"
+      },
+      {
+        "form": "04_ucf",
+        "field": "certificate_date",
+        "direction": "lenient-improved",
+        "strict_run1": false,
+        "strict_run2": false,
+        "lenient_run1": false,
+        "lenient_run2": true,
+        "run1_extracted": "2001-01-01",
+        "run2_extracted": "null"
+      },
+      {
+        "form": "05_seattle",
+        "field": "additional_insured_checked",
+        "direction": "fixed",
+        "strict_run1": false,
+        "strict_run2": true,
+        "lenient_run1": false,
+        "lenient_run2": true,
+        "run1_extracted": "null",
+        "run2_extracted": "False"
+      }
+    ]
+  },
+  "final": {
+    "dirs": {
+      "final_a": "outputs/final_a",
+      "final_b": "outputs/final_b",
+      "final_c": "outputs/final_c"
+    },
+    "per_run_metrics": {
+      "final_a": {
+        "strict_accuracy": 0.8981481481481481,
+        "lenient_accuracy": 0.9629629629629629,
+        "per_field_strict": {
+          "insured_name": 1.0,
+          "producer_name": 0.8333333333333334,
+          "certificate_date": 0.8333333333333334,
+          "insurer_a_name": 1.0,
+          "insurer_a_naic": 0.6666666666666666,
+          "gl_policy_number": 0.8333333333333334,
+          "gl_effective": 0.8333333333333334,
+          "gl_expiry": 0.8333333333333334,
+          "gl_each_occurrence": 1.0,
+          "gl_general_aggregate": 1.0,
+          "auto_policy_number": 0.6666666666666666,
+          "auto_combined_single_limit": 1.0,
+          "umbrella_policy_number": 1.0,
+          "umbrella_each_occurrence": 1.0,
+          "wc_policy_number": 0.8333333333333334,
+          "wc_each_accident": 1.0,
+          "certificate_holder": 1.0,
+          "additional_insured_checked": 0.8333333333333334
+        },
+        "per_field_lenient": {
+          "insured_name": 1.0,
+          "producer_name": 0.8333333333333334,
+          "certificate_date": 0.8333333333333334,
+          "insurer_a_name": 1.0,
+          "insurer_a_naic": 1.0,
+          "gl_policy_number": 1.0,
+          "gl_effective": 1.0,
+          "gl_expiry": 1.0,
+          "gl_each_occurrence": 1.0,
+          "gl_general_aggregate": 1.0,
+          "auto_policy_number": 0.8333333333333334,
+          "auto_combined_single_limit": 1.0,
+          "umbrella_policy_number": 1.0,
+          "umbrella_each_occurrence": 1.0,
+          "wc_policy_number": 1.0,
+          "wc_each_accident": 1.0,
+          "certificate_holder": 1.0,
+          "additional_insured_checked": 0.8333333333333334
+        },
+        "per_form_strict": {
+          "01_kennesaw": 0.9444444444444444,
+          "02_mdot": 1.0,
+          "03_nyc": 1.0,
+          "04_ucf": 0.7777777777777778,
+          "06_tampa": 1.0,
+          "08_syracuse": 0.6666666666666666
+        },
+        "per_form_lenient": {
+          "01_kennesaw": 0.9444444444444444,
+          "02_mdot": 1.0,
+          "03_nyc": 1.0,
+          "04_ucf": 0.9444444444444444,
+          "06_tampa": 1.0,
+          "08_syracuse": 0.8888888888888888
+        },
+        "per_form_sources": {
+          "01_kennesaw": [
+            "text",
+            "image"
+          ],
+          "02_mdot": [
+            "text",
+            "form_fields",
+            "image"
+          ],
+          "03_nyc": [
+            "text",
+            "image"
+          ],
+          "04_ucf": [
+            "text",
+            "image"
+          ],
+          "06_tampa": [
+            "text",
+            "image"
+          ],
+          "08_syracuse": [
+            "text",
+            "image"
+          ]
+        },
+        "hallucination_null_slots": 58,
+        "hallucination_count": 1,
+        "hallucination_rate": 0.017241379310344827,
+        "validator_true_positives": 2,
+        "validator_false_positives": 0,
+        "validator_false_negatives": 9,
+        "validator_fp_list": []
+      },
+      "final_b": {
+        "strict_accuracy": 0.8981481481481481,
+        "lenient_accuracy": 0.9629629629629629,
+        "per_field_strict": {
+          "insured_name": 1.0,
+          "producer_name": 0.8333333333333334,
+          "certificate_date": 0.8333333333333334,
+          "insurer_a_name": 1.0,
+          "insurer_a_naic": 0.6666666666666666,
+          "gl_policy_number": 0.8333333333333334,
+          "gl_effective": 0.8333333333333334,
+          "gl_expiry": 0.8333333333333334,
+          "gl_each_occurrence": 1.0,
+          "gl_general_aggregate": 1.0,
+          "auto_policy_number": 0.6666666666666666,
+          "auto_combined_single_limit": 1.0,
+          "umbrella_policy_number": 1.0,
+          "umbrella_each_occurrence": 1.0,
+          "wc_policy_number": 0.8333333333333334,
+          "wc_each_accident": 1.0,
+          "certificate_holder": 1.0,
+          "additional_insured_checked": 0.8333333333333334
+        },
+        "per_field_lenient": {
+          "insured_name": 1.0,
+          "producer_name": 0.8333333333333334,
+          "certificate_date": 0.8333333333333334,
+          "insurer_a_name": 1.0,
+          "insurer_a_naic": 1.0,
+          "gl_policy_number": 1.0,
+          "gl_effective": 1.0,
+          "gl_expiry": 1.0,
+          "gl_each_occurrence": 1.0,
+          "gl_general_aggregate": 1.0,
+          "auto_policy_number": 0.8333333333333334,
+          "auto_combined_single_limit": 1.0,
+          "umbrella_policy_number": 1.0,
+          "umbrella_each_occurrence": 1.0,
+          "wc_policy_number": 1.0,
+          "wc_each_accident": 1.0,
+          "certificate_holder": 1.0,
+          "additional_insured_checked": 0.8333333333333334
+        },
+        "per_form_strict": {
+          "01_kennesaw": 0.9444444444444444,
+          "02_mdot": 1.0,
+          "03_nyc": 1.0,
+          "04_ucf": 0.7777777777777778,
+          "06_tampa": 1.0,
+          "08_syracuse": 0.6666666666666666
+        },
+        "per_form_lenient": {
+          "01_kennesaw": 0.9444444444444444,
+          "02_mdot": 1.0,
+          "03_nyc": 1.0,
+          "04_ucf": 0.9444444444444444,
+          "06_tampa": 1.0,
+          "08_syracuse": 0.8888888888888888
+        },
+        "per_form_sources": {
+          "01_kennesaw": [
+            "text",
+            "image"
+          ],
+          "02_mdot": [
+            "text",
+            "form_fields",
+            "image"
+          ],
+          "03_nyc": [
+            "text",
+            "image"
+          ],
+          "04_ucf": [
+            "text",
+            "image"
+          ],
+          "06_tampa": [
+            "text",
+            "image"
+          ],
+          "08_syracuse": [
+            "text",
+            "image"
+          ]
+        },
+        "hallucination_null_slots": 58,
+        "hallucination_count": 1,
+        "hallucination_rate": 0.017241379310344827,
+        "validator_true_positives": 2,
+        "validator_false_positives": 0,
+        "validator_false_negatives": 9,
+        "validator_fp_list": []
+      },
+      "final_c": {
+        "strict_accuracy": 0.8981481481481481,
+        "lenient_accuracy": 0.9629629629629629,
+        "per_field_strict": {
+          "insured_name": 1.0,
+          "producer_name": 0.8333333333333334,
+          "certificate_date": 0.8333333333333334,
+          "insurer_a_name": 1.0,
+          "insurer_a_naic": 0.6666666666666666,
+          "gl_policy_number": 0.8333333333333334,
+          "gl_effective": 0.8333333333333334,
+          "gl_expiry": 0.8333333333333334,
+          "gl_each_occurrence": 1.0,
+          "gl_general_aggregate": 1.0,
+          "auto_policy_number": 0.6666666666666666,
+          "auto_combined_single_limit": 1.0,
+          "umbrella_policy_number": 1.0,
+          "umbrella_each_occurrence": 1.0,
+          "wc_policy_number": 0.8333333333333334,
+          "wc_each_accident": 1.0,
+          "certificate_holder": 1.0,
+          "additional_insured_checked": 0.8333333333333334
+        },
+        "per_field_lenient": {
+          "insured_name": 1.0,
+          "producer_name": 0.8333333333333334,
+          "certificate_date": 0.8333333333333334,
+          "insurer_a_name": 1.0,
+          "insurer_a_naic": 1.0,
+          "gl_policy_number": 1.0,
+          "gl_effective": 1.0,
+          "gl_expiry": 1.0,
+          "gl_each_occurrence": 1.0,
+          "gl_general_aggregate": 1.0,
+          "auto_policy_number": 0.8333333333333334,
+          "auto_combined_single_limit": 1.0,
+          "umbrella_policy_number": 1.0,
+          "umbrella_each_occurrence": 1.0,
+          "wc_policy_number": 1.0,
+          "wc_each_accident": 1.0,
+          "certificate_holder": 1.0,
+          "additional_insured_checked": 0.8333333333333334
+        },
+        "per_form_strict": {
+          "01_kennesaw": 0.9444444444444444,
+          "02_mdot": 1.0,
+          "03_nyc": 1.0,
+          "04_ucf": 0.7777777777777778,
+          "06_tampa": 1.0,
+          "08_syracuse": 0.6666666666666666
+        },
+        "per_form_lenient": {
+          "01_kennesaw": 0.9444444444444444,
+          "02_mdot": 1.0,
+          "03_nyc": 1.0,
+          "04_ucf": 0.9444444444444444,
+          "06_tampa": 1.0,
+          "08_syracuse": 0.8888888888888888
+        },
+        "per_form_sources": {
+          "01_kennesaw": [
+            "text",
+            "image"
+          ],
+          "02_mdot": [
+            "text",
+            "form_fields",
+            "image"
+          ],
+          "03_nyc": [
+            "text",
+            "image"
+          ],
+          "04_ucf": [
+            "text",
+            "image"
+          ],
+          "06_tampa": [
+            "text",
+            "image"
+          ],
+          "08_syracuse": [
+            "text",
+            "image"
+          ]
+        },
+        "hallucination_null_slots": 58,
+        "hallucination_count": 1,
+        "hallucination_rate": 0.017241379310344827,
+        "validator_true_positives": 2,
+        "validator_false_positives": 0,
+        "validator_false_negatives": 9,
+        "validator_fp_list": []
+      }
+    },
+    "aggregate": {
+      "strict_mean": 0.8981481481481483,
+      "strict_min": 0.8981481481481481,
+      "strict_max": 0.8981481481481481,
+      "lenient_mean": 0.9629629629629629,
+      "lenient_min": 0.9629629629629629,
+      "lenient_max": 0.9629629629629629,
+      "per_form_strict_mean": {
+        "01_kennesaw": 0.9444444444444443,
+        "02_mdot": 1.0,
+        "03_nyc": 1.0,
+        "04_ucf": 0.7777777777777778,
+        "06_tampa": 1.0,
+        "08_syracuse": 0.6666666666666666
+      },
+      "per_form_lenient_mean": {
+        "01_kennesaw": 0.9444444444444443,
+        "02_mdot": 1.0,
+        "03_nyc": 1.0,
+        "04_ucf": 0.9444444444444443,
+        "06_tampa": 1.0,
+        "08_syracuse": 0.8888888888888888
+      },
+      "hallucination_rate": 0.017241379310344827,
+      "hallucination_count": 3,
+      "hallucination_null_slots": 174,
+      "unstable_fields": [],
+      "systematic_errors": [
+        {
+          "form": "01_kennesaw",
+          "field": "auto_policy_number",
+          "gt": null,
+          "is_placeholder_gt": false,
+          "pred_per_run": {
+            "final_a": "XYZ1234567",
+            "final_b": "XYZ1234567",
+            "final_c": "XYZ1234567"
+          },
+          "evidence_per_run": {
+            "final_a": "XYZ1234567",
+            "final_b": "XYZ1234567",
+            "final_c": "XYZ1234567"
+          }
+        },
+        {
+          "form": "04_ucf",
+          "field": "certificate_date",
+          "gt": "01/01/20**",
+          "is_placeholder_gt": true,
+          "pred_per_run": {
+            "final_a": "2001-01-01",
+            "final_b": "2001-01-01",
+            "final_c": "2001-01-01"
+          },
+          "evidence_per_run": {
+            "final_a": "01/01/20**",
+            "final_b": "01/01/20**",
+            "final_c": "01/01/20**"
+          }
+        },
+        {
+          "form": "08_syracuse",
+          "field": "producer_name",
+          "gt": "Broker Information",
+          "is_placeholder_gt": false,
+          "pred_per_run": {
+            "final_a": null,
+            "final_b": null,
+            "final_c": null
+          },
+          "evidence_per_run": {
+            "final_a": "",
+            "final_b": "",
+            "final_c": ""
+          }
+        },
+        {
+          "form": "08_syracuse",
+          "field": "additional_insured_checked",
+          "gt": false,
+          "is_placeholder_gt": false,
+          "pred_per_run": {
+            "final_a": null,
+            "final_b": null,
+            "final_c": null
+          },
+          "evidence_per_run": {
+            "final_a": "",
+            "final_b": "",
+            "final_c": ""
+          }
+        }
+      ]
+    },
+    "systematic_failures": [
+      {
+        "form": "08_syracuse",
+        "field": "additional_insured_checked",
+        "expected": "False",
+        "extracted": "null",
+        "evidence": "(none)",
+        "root_cause": "checkbox",
+        "label_ambiguous": true,
+        "ambiguous_note": "Blank template form: the ADDL INSD checkbox has no filled state. GT 'false' is an editorial interpretation, not read from a completed form. The description field mentions additional-insured language, so both true and false are defensible \u2014 treat evaluation of this field as advisory only.",
+        "pred_per_run": {
+          "final_a": "null",
+          "final_b": "null",
+          "final_c": "null"
+        }
+      },
+      {
+        "form": "08_syracuse",
+        "field": "producer_name",
+        "expected": "Broker Information",
+        "extracted": "null",
+        "evidence": "(none)",
+        "root_cause": "layout",
+        "label_ambiguous": false,
+        "ambiguous_note": "",
+        "pred_per_run": {
+          "final_a": "null",
+          "final_b": "null",
+          "final_c": "null"
+        }
+      },
+      {
+        "form": "04_ucf",
+        "field": "certificate_date",
+        "expected": "01/01/20**",
+        "extracted": "2001-01-01",
+        "evidence": "01/01/20**",
+        "root_cause": "placeholder",
+        "label_ambiguous": false,
+        "ambiguous_note": "",
+        "pred_per_run": {
+          "final_a": "2001-01-01",
+          "final_b": "2001-01-01",
+          "final_c": "2001-01-01"
+        }
+      }
+    ]
+  },
+  "documented_fixes": [
+    {
+      "form": "02_mdot",
+      "field": "certificate_holder",
+      "fix_description": "Prompt rule 8 (scoped to certificate_holder): concatenate AcroForm address sub-fields (FullName + LineOne + LineTwo + CityName) into a single string.",
+      "run1_extracted": "State of Michigan",
+      "run2_extracted": "State of Michigan\nAttn: Department of Transportation, Office of Rail\n425 W Ottawa St.\nLansing, MI 48933",
+      "strict_run1": false,
+      "strict_run2": true,
+      "crop_run1": "docs/failures/02_mdot_certificate_holder_run1.png",
+      "crop_run2": "docs/failures/02_mdot_certificate_holder_run2.png"
+    }
+  ]
+}

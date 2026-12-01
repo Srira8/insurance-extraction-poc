@@ -10,7 +10,7 @@ ROOT = Path(__file__).parent.parent
 GROUND_TRUTH_DIR = ROOT / "data" / "ground_truth"
 
 sys.path.insert(0, str(ROOT))
-from src.schema import Acord25
+from src.schema import Acord25, load_ground_truth
 
 errors: list[str] = []
 
@@ -21,7 +21,7 @@ if not yaml_files:
 
 for path in yaml_files:
     try:
-        data = yaml.safe_load(path.read_text())
+        data = load_ground_truth(path)
     except yaml.YAMLError as e:
         errors.append(f"{path.name}: YAML parse error: {e}")
         continue

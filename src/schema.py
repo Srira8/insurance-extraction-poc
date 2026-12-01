@@ -1,5 +1,16 @@
-from typing import Optional
+import datetime
+from pathlib import Path
+from typing import Any, Optional
+
+import yaml
 from pydantic import BaseModel
+
+
+def load_ground_truth(path: Path) -> dict[str, Any]:
+    data = yaml.safe_load(Path(path).read_text())
+    # PyYAML parses bare YYYY-MM-DD values as datetime.date; convert to ISO strings
+    # so they pass Acord25's str fields without requiring quotes in the YAML files.
+    return {k: v.isoformat() if isinstance(v, datetime.date) else v for k, v in data.items()}
 
 
 class Acord25(BaseModel):
