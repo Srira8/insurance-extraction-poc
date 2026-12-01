@@ -31,7 +31,7 @@ Each PDF is processed through three parallel sources: pdfplumber extracts the te
 
 ## Results
 
-### Accuracy — final frozen-prompt runs
+### Accuracy — final runs (prompt frozen, default sampling)
 
 Evaluated on the 6 filled forms, 18 fields each. Blank controls (05\_seattle, 07\_nps) are excluded from accuracy but included in the hallucination count.
 
@@ -61,7 +61,7 @@ Evaluated on the 6 filled forms, 18 fields each. Blank controls (05\_seattle, 07
 |-----|--------|---------|---------------|
 | run1 — baseline | 90.7% | 97.2% | No prompt engineering |
 | run2 | 88.9% | 96.3% | Added a rule to concatenate AcroForm address sub-fields for `certificate_holder`. Fixed `02_mdot`; the rule applied too broadly and caused three regressions (`03_nyc` insured\_name, `04_ucf` insured\_name, `04_ucf` producer\_name). |
-| final a/b/c | **89.8%** | **96.3%** | Scoped the concatenation rule to `certificate_holder` only; added an explicit constraint that all other fields are name-only. Prompt frozen; all three runs gave identical results. |
+| final a/b/c | **89.8%** | **96.3%** | Scoped the concatenation rule to `certificate_holder` only; added an explicit constraint that all other fields are name-only. Prompt frozen, default sampling; all three runs produced identical outputs. |
 
 ---
 
@@ -85,7 +85,7 @@ The GL policy number `XYZ1234567` appears in the ACORD 25 auto row of this form.
 
 The form uses the placeholder date `01/01/20**`. The model completed it to `2001-01-01` even though its own evidence quote shows the mask characters. This is an instruction-following failure: the prompt says to return null for placeholder values, but the model resolved the mask anyway.
 
-In run2 (before the prompt was frozen) the model returned null for this field — but that was run-to-run variance, not a fix. Run2 was not at temperature 0. The frozen final runs consistently return `2001-01-01`.
+All runs used default sampling. Run2 returned null for this field, but run1 and all three final runs returned `2001-01-01`, so the model is inconsistent on this field — the run2 null reflects sampling variance, not a reliable improvement.
 
 | | |
 |---|---|
@@ -152,7 +152,7 @@ The two true positives show that these failures are detectable from the model's 
 - **One labeler**: all ground-truth labels were written by the same person who wrote the extraction code, with no independent review.
 - **Labels committed before model ran**: commit `cbb41ce` predates any API call, which prevents label-fitting to model outputs. However, the forms were chosen before labeling, and selection bias cannot be ruled out.
 - **Placeholder labeling and the lenient metric**: the decision to label `01/01/20**` as a placeholder (rather than requiring the model to output the literal string) is an editorial judgment that lowers the apparent error count. The choice is stated explicitly but reasonable people may disagree.
-- **No variance estimate from the final runs**: the three final runs (`final_a`, `final_b`, `final_c`) produced identical results on every field. The SDK used does not expose a temperature parameter, and the frozen prompt appears to have made the model fully deterministic. The three runs therefore do not provide an independent variance estimate.
+- **Weak stability signal from the final runs**: all runs used default sampling. The three final runs (`final_a`, `final_b`, `final_c`) produced identical outputs on every field, which is a weak stability signal from only 3 runs — not a demonstration that the model is deterministic. Differences between run1 and run2 combine a prompt change with unmeasured sampling variance, so the accuracy delta between those two runs cannot be attributed solely to the prompt.
 - **Prompt and validators fit to run1**: the concatenation rule, the name-only constraint, the same-policy-number check, and the ungrounded-value check were all designed after observing run1 on these same forms. The final accuracy numbers are in-sample with respect to those changes.
 - **Model used to assist label checking**: `claude-sonnet-4-6` — the same model used for extraction — was used during development to sanity-check a subset of the ground-truth labels. This introduces a potential circularity.
 
