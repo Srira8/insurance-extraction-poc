@@ -19,7 +19,7 @@ Eight real-world ACORD 25 PDFs collected from public government procurement port
 | 7 | `data/forms/07_nps.pdf` | National Park Service | **Blank control** — excluded from accuracy |
 | 8 | `data/forms/08_syracuse.pdf` | Syracuse University | Filled, template artefacts |
 
-PDFs are not included in this repository.
+PDFs are not included in this repository. The sample forms belong to their respective publishers and to ACORD and are not redistributed here. See `scripts/download_forms.sh` to fetch them from their original public sources.
 
 ---
 
@@ -31,7 +31,7 @@ Each PDF is processed through three parallel sources: pdfplumber extracts the te
 
 ## Results
 
-### Accuracy — final runs (prompt frozen, default sampling)
+### Accuracy — final runs (prompt frozen, default sampling) — in-sample
 
 Evaluated on the 6 filled forms, 18 fields each. Blank controls (05\_seattle, 07\_nps) are excluded from accuracy but included in the hallucination count.
 
@@ -39,7 +39,9 @@ Evaluated on the 6 filled forms, 18 fields each. Blank controls (05\_seattle, 07
 |--------|-------|
 | Strict accuracy | **89.8%** |
 | Lenient accuracy | **96.3%** |
-| Hallucination rate | 1 of 58 empty fields per run |
+| Hallucination rate | 1 of 58 null-labeled slots per run |
+
+The 58 null-labeled slots are the fields whose ground-truth value is null: 24 across the 6 filled forms and 34 across the 2 blank controls (which label every field null). The model hallucinated a value in 1 of those 58 slots per run. Note that `04_ucf` `certificate_date` — where the model fabricated `2001-01-01` from the masked placeholder `01/01/20**` — is a second invented value that this metric does not count, because the ground-truth label for that field is the placeholder string, not null.
 
 > **Strict**: exact/fuzzy match required.
 > **Lenient**: a placeholder ground-truth value (e.g. `01/01/20**`, `#####`) paired with a null prediction counts as correct, because the model correctly declined to invent a value.
@@ -85,7 +87,7 @@ The GL policy number `XYZ1234567` appears in the ACORD 25 auto row of this form.
 
 The form uses the placeholder date `01/01/20**`. The model completed it to `2001-01-01` even though its own evidence quote shows the mask characters. This is an instruction-following failure: the prompt says to return null for placeholder values, but the model resolved the mask anyway.
 
-All runs used default sampling. Run2 returned null for this field, but run1 and all three final runs returned `2001-01-01`, so the model is inconsistent on this field — the run2 null reflects sampling variance, not a reliable improvement.
+All runs used default sampling. Run2 returned null for this field, but run1 and all three final runs returned `2001-01-01`, so the model is inconsistent on this field — the run2 null is consistent with sampling variance, not a reliable improvement.
 
 | | |
 |---|---|
@@ -127,7 +129,7 @@ The checkbox exists in the form but has no filled state. Ground truth is `false`
 
 ## Validators
 
-Two structural checks were added after observing run1 failures on the same forms (see Limitations):
+Two structural checks were added after observing run1 failures on the same forms (see Limitations). They were applied retrospectively to the stored JSON outputs of run1, run2, and the final runs — no API calls were re-run. The TP/FP/FN figures below come from that retrospective pass on the already-saved extraction results.
 
 1. **Same policy number on different coverage lines** — flags when `auto_policy_number`, `umbrella_policy_number`, or `wc_policy_number` equals `gl_policy_number`. Fires on the `01_kennesaw` auto error above.
 2. **Ungrounded value** — flags when a field is non-null but its evidence quote contains placeholder mask characters (`**`, `##`, `XXX`, or a digit immediately followed by `*`). A lone `#` (as in a "NAIC #" column header) does not trigger it. Fires on the `04_ucf` certificate\_date error above.
@@ -164,7 +166,8 @@ The two true positives show that these failures are detectable from the model's 
 python3.11 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env   # add ANTHROPIC_API_KEY
+cp .env.example .env        # then paste your ANTHROPIC_API_KEY
+bash scripts/download_forms.sh   # fetches the 8 PDFs into data/forms/
 ```
 
 ```
